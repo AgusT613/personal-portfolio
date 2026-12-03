@@ -65,6 +65,7 @@
     "filterByTech": "Filtrar por tecnología:",
     "noMatchingProjects": "No se encontraron proyectos con las tecnologías seleccionadas.",
     "clearFilters": "Limpiar filtros",
+    "demoDelayNote": "Nota: Algunos proyectos en vivo utilizan servidores gratuitos que se pausan automáticamente cuando no están en uso. Si al abrir una demo notas que tarda en cargar, por favor espera alrededor de un minuto mientras el sistema vuelve a encenderse.",
     "homebanking": {
       "description": "Proyecto para un programa de capacitación en FullStack Developer, junto a un equipo de desarrollo. Aplicación web de homebanking, amigable al usuario y de fácil navegación. API REST y autenticación desarrollada con django-rest-framework.",
       "imageAlt": "Prevista de la aplicación de homebanking desarrollada para la web. La plataforma se llama ITBANK y allí se pueden realizar operaciones bancarias desde a comodidad de un celular."

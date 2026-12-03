@@ -76,6 +76,13 @@ const availableTechnologies = Array.from(techCountsMap.entries()).sort(
 <section id="projects" class="project-section">
   <TitleSection>{t("project.sectionTitle")}</TitleSection>
 
+  <div class="demo-delay-note" role="note">
+    <div class="demo-delay-icon-wrapper" aria-hidden="true">
+      <Icon name="tabler:info-circle" class="demo-delay-icon" />
+    </div>
+    <p class="demo-delay-text">{t("project.demoDelayNote")}</p>
+  </div>
+
   <!-- Filter Controls -->
   <div class="project-filter-container">
     <div class="filter-header">
@@ -133,6 +140,43 @@ const availableTechnologies = Array.from(techCountsMap.entries()).sort(
     padding-top: 7rem;
     width: 100%;
     box-sizing: border-box;
+  }
+
+  .demo-delay-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    padding: 0.9rem 1.15rem;
+    margin-bottom: 1.75rem;
+    background: rgba(30, 41, 59, 0.45);
+    border: 1px solid rgba(168, 85, 247, 0.25);
+    border-radius: 0.85rem;
+    box-sizing: border-box;
+  }
+
+  .demo-delay-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.35rem;
+    border-radius: 0.5rem;
+    background: rgba(168, 85, 247, 0.15);
+    border: 1px solid rgba(168, 85, 247, 0.25);
+    color: #d8b4fe;
+    flex-shrink: 0;
+    margin-top: 0.05rem;
+  }
+
+  :global(.demo-delay-icon) {
+    width: 1.1rem;
+    height: 1.1rem;
+  }
+
+  .demo-delay-text {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: #cbd5e1;
   }
 
   .project-filter-container {
