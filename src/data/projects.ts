@@ -128,47 +128,49 @@ export const PROJECTS_DATA: IProjectData[] = [
       // }
     ],
   },
-  {
-    id: "animeSearch",
-    nameKey: "project.animeSearch.title",
-    translationId: "animeSearch",
-    technologies: [
-      { icon: "logos:nextjs", label: "NextJS" },
-      { icon: "logos:css-3", label: "CSS Modules" },
-    ],
-    image: "fallback",
-    links: [
-      {
-        href: "https://github.com/AgusT613/consumet-series-search-app",
-        type: "github-front",
-      },
-      // TODO: Add link to deployed web app
-      // {
-      //   href: "", 
-      //   type: "live",
-      // }
-    ],
-  },
-  {
-    id: "contadorBobinador",
-    nameKey: "project.contadorBobinador.title",
-    translationId: "contadorBobinador",
-    technologies: [
-      { icon: "logos:arduino", label: "Arduino" },
-      { icon: "simple-icons:cplusplus", label: "C++" },
-    ],
-    image: "fallback",
-    links: [
-      // TODO: Add link to code repo
-      // {
-      //   href: "", 
-      //   type: "github-repo"
-      // },
-      // TODO: Add link to youtube video
-      // {
-      //   href: "", 
-      //   type: "demo"
-      // }
-    ],
-  },
+  // TODO: Decide to include this or not in future releases
+  // {
+  //   id: "animeSearch",
+  //   nameKey: "project.animeSearch.title",
+  //   translationId: "animeSearch",
+  //   technologies: [
+  //     { icon: "logos:nextjs", label: "NextJS" },
+  //     { icon: "logos:css-3", label: "CSS Modules" },
+  //   ],
+  //   image: "fallback",
+  //   links: [
+  //     {
+  //       href: "https://github.com/AgusT613/consumet-series-search-app",
+  //       type: "github-front",
+  //     },
+  //     // TODO: Add link to deployed web app
+  //     // {
+  //     //   href: "", 
+  //     //   type: "live",
+  //     // }
+  //   ],
+  // },
+  // TODO: Decide to include this or not in future releases
+  // {
+  //   id: "contadorBobinador",
+  //   nameKey: "project.contadorBobinador.title",
+  //   translationId: "contadorBobinador",
+  //   technologies: [
+  //     { icon: "logos:arduino", label: "Arduino" },
+  //     { icon: "simple-icons:cplusplus", label: "C++" },
+  //   ],
+  //   image: "fallback",
+  //   links: [
+  //     // TODO: Add link to code repo
+  //     // {
+  //     //   href: "", 
+  //     //   type: "github-repo"
+  //     // },
+  //     // TODO: Add link to youtube video
+  //     // {
+  //     //   href: "", 
+  //     //   type: "demo"
+  //     // }
+  //   ],
+  // },
 ];
